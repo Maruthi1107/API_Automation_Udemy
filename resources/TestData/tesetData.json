@@ -1,0 +1,10 @@
+{
+  "username": "postman",
+  "password": "password",
+  "endpoint": "products",
+  "technology": ["AI","ML","GPT"],
+  "contact": [
+    "email":"abc@gmail.com",
+    "phone":"123456"
+  ]
+}

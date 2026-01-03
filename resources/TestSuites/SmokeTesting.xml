@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="API Automation Session Somke Suite">
+    <test name="API Users TestCases">
+        <classes>
+            <class name="UserManagement.getPostmanEcho">
+
+            </class>
+        </classes>
+    </test>
+</suite>
